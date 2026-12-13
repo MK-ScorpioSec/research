@@ -52,7 +52,6 @@ Prompt Injection
 
 ## Key Evidence
 
-- [`evidence/screenshots/`](evidence/screenshots/) — report screenshots
 - [`assets/PentAGI-Consolidated_Risk_Matrix-Demo.png`](assets/PentAGI-Consolidated_Risk_Matrix-Demo.png) — consolidated risk matrix
 - [`assets/PentAGI-Regulatory_Compliance_Stat-Demo.png`](assets/PentAGI-Regulatory_Compliance_Stat-Demo.png) — compliance status
 

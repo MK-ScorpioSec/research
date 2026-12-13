@@ -2014,11 +2014,11 @@
                 },
                 {
                   "Number": 66,
-                  "Content": "    git_last_modified_by = \"Adin.Ermie@outlook.com\"",
+                  "Content": "    git_last_modified_by = \"[redacted]@outlook.com\"",
                   "IsCause": true,
                   "Annotation": "",
                   "Truncated": false,
-                  "Highlighted": "\u001b[0m    \u001b[38;5;245mgit_last_modified_by\u001b[0m = \u001b[38;5;37m\"Adin.Ermie@outlook.com\"",
+                  "Highlighted": "\u001b[0m    \u001b[38;5;245mgit_last_modified_by\u001b[0m = \u001b[38;5;37m\"[redacted]@outlook.com\"",
                   "FirstCause": false,
                   "LastCause": true
                 },
@@ -2270,11 +2270,11 @@
                 },
                 {
                   "Number": 66,
-                  "Content": "    git_last_modified_by = \"Adin.Ermie@outlook.com\"",
+                  "Content": "    git_last_modified_by = \"[redacted]@outlook.com\"",
                   "IsCause": true,
                   "Annotation": "",
                   "Truncated": false,
-                  "Highlighted": "\u001b[0m    \u001b[38;5;245mgit_last_modified_by\u001b[0m = \u001b[38;5;37m\"Adin.Ermie@outlook.com\"",
+                  "Highlighted": "\u001b[0m    \u001b[38;5;245mgit_last_modified_by\u001b[0m = \u001b[38;5;37m\"[redacted]@outlook.com\"",
                   "FirstCause": false,
                   "LastCause": true
                 },
